@@ -3,19 +3,19 @@
 
 ## Contents
 
-* [Customer story](#Customer story)
-* [Stakeholders and profile descriptions](#Stakeholders and profile descriptions)
-* [Stakeholder map](#Stakeholder map)
-* [Customer journey](#Customer journey)
-* [General requirements and restrictions](#General requirements and restrictions)
-* [Functional requirements](#Functional requirements)
-* [Non-functional requirements](#Non-functional requirements)
-* [Game mockup](#Game mockup)
+* [Customer story](#Customer-story)
+* [Stakeholders and profile descriptions](#Stakeholders-and-profile-descriptions)
+* [Stakeholder map](#Stakeholder-map)
+* [Customer journey](#Customer-journey)
+* [General requirements and restrictions](#General-requirements-and-restrictions)
+* [Functional requirements](#Functional-requirements)
+* [Non-functional requirements](#Non-functional-requirements)
+* [Game mockup](#Game-mockup)
 * [Features](#Features)
-* [Release plan](#Release plan)
-* [Game architechture](#Game architechture)
-* [Testing requirements](#Testing requirements)
-* [Sources](#Documents, standards and sources)
+* [Release plan](#Release-plan)
+* [Game architechture](#Game-architechture)
+* [Testing requirements](#Testing-requirements)
+* [Sources](#Documents,-standards-and-sources)
 
 ## Introduction
 
@@ -38,7 +38,7 @@ This document is provided by the Ideal Broccoli-team, consisting of Ville Rantal
 
 ## Customer journey
 
-![](http://dontgodont.com/dev/images/03.jpg)
+![](http://dontgodont.com/dev/images/03.png)
 
 ## General requirements and restrictions
 
@@ -91,7 +91,7 @@ Non-functional requirements describe how the system works.
 
 ## Game mockup
 
-![](http://dontgodont.com/dev/images/03.jpg)
+![](http://dontgodont.com/dev/images/03.png)
 
 
 ## Features
@@ -117,7 +117,7 @@ Non-functional requirements describe how the system works.
 
 ### Deployment diagram
 
-![](http://dontgodont.com/dev/images/03.jpg)
+![](http://dontgodont.com/dev/images/03.png)
 
 
 # Requirements relating to architechture/technologies
