@@ -1,138 +1,68 @@
-# Vaatimusmäärittely
+# Requirement Specification for Project Onslaught
 
 
-## Sisällysluettelo
+## Contents
 
-* [Asiakastarina]()
-* [Sidosryhmät ja profiilikuvaukset]()
-* [Sidosryhmäkuva]()
-* [Asiakaspolku]()
-* [Yleinen käyttötapaus]()
-* [Yleiset toiminnalliset vaatimukset]()
-* [Yleiset ei-toiminnalliset vaatimukset]()
-* [Palvelu MockUp]()
-* [Tärkeimmät ominaisuudet]()
-* [Julkaisun suunnitelma]()
-* [Palvelun/ohjelmiston arkkitehtuuri]()
-* [Testaus ja laadunvarmistus]()
-* [Lähteet]()
+* [Customer story](#Customer story)
+* [Stakeholders and profile descriptions](#Stakeholders and profile descriptions)
+* [Stakeholder map](#Stakeholder map)
+* [Customer journey](#Customer journey)
+* [General requirements and restrictions](#General requirements and restrictions)
+* [Functional requirements](#Functional requirements)
+* [Non-functional requirements](#Non-functional requirements)
+* [Game mockup](#Game mockup)
+* [Features](#Features)
+* [Release plan](#Release plan)
+* [Game architechture](#Game architechture)
+* [Testing requirements](#Testing requirements)
+* [Sources](#Documents, standards and sources)
 
-## Johdatus
+## Introduction
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
-totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
-dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
-sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+This document was created as a part of JAMK University of Applied Sciences Mobile Project-course (TTOW0630). It is designed to give the reader a detailed description of the project that was the core part of the course. This document is based on a sample document provided by a JAMK lecturer Marko "Narsuman" Rintamäki.  
 
+### Game description
 
-### Palvelukuvaus
+"Project Onslaught" is an hex-based, turn-based strategy game for Android. The main idea of the game is to build units, collect resources and fight enemies to survive for as long as possible. It uses OpenGL and is coded mainly with C++, using some Java.
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
-totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
-dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
-sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur? 
+### Requirement specification client
 
-### Vaatimusmäärittelytyön tilaaja
+This document is intended for the course lecturer Pasi Manninen as a part of our mandatory documentation.  
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
+### Requirement specification provider
 
-### Vaatimusmäärittelyn toimittaja
+This document is provided by the Ideal Broccoli-team, consisting of Ville Rantala and Jaakko Tammela.
 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
-
-## Asiakastarina
-
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
-totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
-dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
-sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
-
-## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
-
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
-totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
-dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
-sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
-
-## Sidosryhmäkuva (Stakeholder map)
-
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
-totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
-dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
-sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
-
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
-
-## Asiakaspolku (Customer Journey)
-
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
-totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
-dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
-sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
-
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
+## Customer story
 
 
-## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
+## Customer journey
 
-Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
-sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
+![](http://dontgodont.com/dev/images/03.jpg)
 
+## General requirements and restrictions
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+General features that must be in the release version of the game.
+
+| Id | Requirement description | Category | In charge |
 |:-:|:-:|:-:|:-:|
-| GENREQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| GENREQ001 | Game must display 2D graphics | Graphics | VilRan | 
+| GENREQ002 | Game must generate a map that contains resources and acts as the playable area | Gameplay | VilRan | 
+| GENREQ003 | You have to be able to move the game camera | Controls | VilRan | 
+| GENREQ004 | Units have to be able to fight each other | Gameplay | VilRan | 
+| GENREQ005 | You have to be able to recruit more units from buildings | Gameplay | Jisti007 | 
+| GENREQ006 | You have to be able save and load your game | Other | Jisti007 | 
 
 
+## General Use Cases
 
-## Yleiset käyttötapaukset (General Use Cases)
+![](http://dontgodont.com/dev/images/01.jpg)
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
-totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
-dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
-sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+## Functional requirements
 
-![](https://openclipart.org/image/800px/svg_to_png/28058/cfry-Use-Case.png&disposition=attachment)
+Functional requirements describe what the program should do.
 
-
-## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
-
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
-totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
-dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
-sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+| Id | Requirement description | Category | In charge |
 |:-:|:-:|:-:|:-:|
 | REQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 | REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
@@ -141,170 +71,72 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 | REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 
 
-## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
+## Non-functional requirements
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
-totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
-dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
-sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+Non-functional requirements describe how the system works.
 
-### Suorituskyky? (Performance)
+### Performance
 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+| Id | Requirement description | Category | In charge |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-
-### Luotettavuus?
-
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-
-
-### Tietoturva?
-
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
+| REQ001 | Game has to run on API level 18 | Compatibility |  | 
+| REQ002 | Game has to run at the very least 30 fps, target 60 | Performance |  |
 
 ### Käytettävyys
 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+| Id | Requirement description | Category | In charge |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
+| REQ001 | Game has to be playable on different size screes | Compatibility |  |
+
+## Game mockup
+
+![](http://dontgodont.com/dev/images/03.jpg)
 
 
-## Palvelu MockUp-prototyyppi
+## Features
 
-
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
-
-![](https://openclipart.org/image/800px/svg_to_png/236916/1452485143.png&disposition=attachment)
-
-
-## Tärkeimmät tunnistetut ominaisuudet (Features)
-
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
-
-| Ominaisuus | Prioriteetti | Muuta |
+| Feature | Priority | Other info |
 | :-: | :-: | :-: |
-| [Ominaisuus 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 5](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 6](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 7](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
+| [App draws 2D graphics](https://github.com/Jisti007/Mobile-Project-ideal-broccoli/issues/1) | P1 | |
+| [Generate random hex-based maps](https://github.com/Jisti007/Mobile-Project-ideal-broccoli/issues/2) | P1 | |
+| [Different map terrains](https://github.com/Jisti007/Mobile-Project-ideal-broccoli/issues/5) | P1 | |
+| [Movable camera](https://github.com/Jisti007/Mobile-Project-ideal-broccoli/issues/13) | P1 | |
+| [Texture loading](https://github.com/Jisti007/Mobile-Project-ideal-broccoli/issues/34) | P1 | |
+| [Asset loading through XML-files](https://github.com/Jisti007/Mobile-Project-ideal-broccoli/issues/35) | P1 | |
+| [Units can move around and fight each other](https://github.com/Jisti007/Mobile-Project-ideal-broccoli/issues/10) | P1 | |
+| [Buildings can produce units](https://github.com/Jisti007/Mobile-Project-ideal-broccoli/issues/7) | P1 | |
+| [Game follows a turn system, player has to finish his turn by pressing end-turn button](https://github.com/Jisti007/Mobile-Project-ideal-broccoli/issues/15) | P1 | |
+| [You can save your game and load that game even after app has been closed](https://github.com/Jisti007/Mobile-Project-ideal-broccoli/issues/23) | P2 | |
+| [Enemy has a simple AI that sends units to attack you](https://github.com/Jisti007/Mobile-Project-ideal-broccoli/issues/4) | P1 | |
+| [Game has a "Survival"-gamemode](https://github.com/Jisti007/Mobile-Project-ideal-broccoli/issues/6) | P1 | |
+| [Game has a menu to access different gamemodes](https://github.com/Jisti007/Mobile-Project-ideal-broccoli/issues/37) | P1 | |
+| [Game has a UI that gives info about the happenings of the game](https://github.com/Jisti007/Mobile-Project-ideal-broccoli/issues/14) | P1 | |
+
+# Game architechture 
+
+### Deployment diagram
+
+![](http://dontgodont.com/dev/images/03.jpg)
 
 
+# Requirements relating to architechture/technologies
 
-## Julkaisun suunnitelma
+### Maintenance
 
-| Aika + Ominaisuuus | Kuvaus | Vastuu | Prioriteetti |
+| Id | Requirement description | Category | In charge |
 |:-:|:-:|:-:|:-:|
-| 1.1.201x [Ominaisuus 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 1.4.201x [Ominaisuus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 15.4.201x [Ominaisuus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 5.5.201x [Ominaisuus 4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
+| REQ001 | Fix gamebreaking bugs | Upkeep |  | 
 
-
-# Palvelun/ohjelmiston arkkitehtuuri 
-
-### Yleinen sijoittelunäkymä (Deployment diagram )
-
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
-
-
-# Arkkitehtuuriin/teknologiaan liityvät vaatimukset
-
-### Ylläpito (Maintenance)
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Yllläpito | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tekninen | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-
-### Yleinen tietokantakuvaus (Database ER-diagram)
-
+<!-- ### Yleinen tietokantakuvaus (Database ER-diagram)
 ER-kaavio
+![](http://dontgodont.com/dev/images/04.jpg)
+-->
 
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
+### Documents, standards and sources
 
+*Sources*
 
-# Testauksen vaatimukset (Testing requirements)
-
-### Testattavuus
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-
-
-
-# Tunnistetut riskit ja testikohteet
-
-  * Riski -> Testaustarve
-  * Vaatimus -> Testaustarve
-
-
-
-### Dokumentit, standardit ja lähteet
-
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
-
-
-*Lähteet*
-
-| ID | Lähde | Kuvaus | Linkki | 
+| ID | Source | Description | Link | 
 |:-:|:-:|:-:|:-:| 
-| Id0 | Wikipedia | Vaatimusmäärittely |   https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusm%C3%A4%C3%A4rittely
-- | 
-| - | -  | - | 
-| - | -  | - | 
-| - | -  | - | 
-
+| Id0 | Narsuman | Requirement specification example | https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/esimerkki-vaatimusmaarittely.md |

@@ -1,8 +1,6 @@
 # Dokumentista
 
-Tämä dokumentti on "elävä"-dokumentti, joka päivittyy jatkuvasti. Se on nykymuodossaan vain karkea runko, jota "voi" käyttää projektien teknisen dokumentoinnin pohjana. Rakennetta saa ja pitää muokata! Tavoitteena on luoda dokumentti, joka yhdistää suunnitteludokumentaation saumattomasti yhteen projektin muun dokumentaation kanssa. Tekijä ei ota mitään vastuuta dokumentin sisällöstä.
-
-tv:NarsuMan
+Dokumentti on jalostettu JAMK:in Ohjelmistotuotannon luennoitsijan Marko "narsuman" Rintamäen luomasta dokumenttipohjasta.
 
 ## Otsikko
 
