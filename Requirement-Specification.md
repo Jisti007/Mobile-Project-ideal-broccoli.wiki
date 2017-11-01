@@ -111,9 +111,9 @@ Non-functional requirements describe how the system works.
 
 # Game architechture 
 
-### Deployment diagram
+### Class diagram
 
-![](http://dontgodont.com/dev/images/03.png)
+![](http://dontgodont.com/images/idealbroccoli/mobileproject.png)
 
 
 # Requirements relating to architechture/technologies
