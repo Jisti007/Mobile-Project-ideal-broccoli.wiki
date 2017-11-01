@@ -54,4 +54,53 @@ future, current and past schedule of Project Onslaught
     </tr>
 </table>
 
-# Work done 
+# Time usage
+
+<table>
+  <tr>
+    <th>Date</th>
+    <th>Amount (hours)</th>
+  </tr>
+  <tr>
+    <td>1.11.2017</td>
+    <td>4</td>
+  </tr>
+  <tr>
+    <td>26.10.2017</td>
+    <td>6</td>
+  </tr>
+  <tr>
+    <td>24.10</td>
+    <td>6</td>
+  </tr>
+  <tr>
+    <td>19.10.2017</td>
+    <td>6</td>
+  </tr>
+  <tr>
+    <td>12.10.2017</td>
+    <td>6</td>
+  </tr>
+  <tr>
+    <td>5.10.2017</td>
+    <td>6</td>
+  </tr>
+  <tr>
+    <td>28.9.2017</td>
+    <td>6</td>
+  </tr>
+  <tr>
+    <td>22.9.2017</td>
+    <td>6</td>
+  </tr>
+  <tr>
+    <td>15.9.2017</td>
+    <td>6</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
+
+In total: 52
