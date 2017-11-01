@@ -1,9 +1,9 @@
 Welcome to the Mobile-Project-ideal-broccoli wiki!
 
-* [Overview](Overview.md)
-* [Requirement Specifitaion](Requirement-Specification.md)
-* [Use Cases](Use-Cases.md)
-* [Class Diagram](Class-Diagram.md)
-* [Mockups](Mockups.md)
-* [Schedule](Schedule.md)
+* [Overview](Overview)
+* [Requirement Specifitaion](Requirement-Specification)
+* [Use Cases](Use-Cases)
+* [Class Diagram](Class-Diagram)
+* [Mockups](Mockups)
+* [Schedule](Schedule)
 * [Doxygen Documentation](https://jisti007.github.io/Mobile-Project-ideal-broccoli/)
