@@ -114,6 +114,7 @@ Non-functional requirements describe how the system works.
 ### Class diagram
 
 ![](http://dontgodont.com/images/idealbroccoli/mobileproject.png)
+[Full size picture](http://dontgodont.com/images/idealbroccoli/mobileproject.png)
 
 
 # Requirements relating to architechture/technologies
