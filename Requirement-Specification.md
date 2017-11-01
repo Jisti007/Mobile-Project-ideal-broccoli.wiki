@@ -3,19 +3,15 @@
 
 ## Contents
 
-* [Customer story](#Customer-story)
-* [Stakeholders and profile descriptions](#Stakeholders-and-profile-descriptions)
-* [Stakeholder map](#Stakeholder-map)
-* [Customer journey](#Customer-journey)
-* [General requirements and restrictions](#General-requirements-and-restrictions)
-* [Functional requirements](#Functional-requirements)
-* [Non-functional requirements](#Non-functional-requirements)
-* [Game mockup](#Game-mockup)
-* [Features](#Features)
-* [Release plan](#Release-plan)
-* [Game architechture](#Game-architechture)
-* [Testing requirements](#Testing-requirements)
-* [Sources](#Documents,-standards-and-sources)
+* [Customer story](#customer-story)
+* [Customer journey](#customer-journey)
+* [General requirements and restrictions](#general-requirements-and-restrictions)
+* [Functional requirements](#functional-requirements)
+* [Non-functional requirements](#non-functional-requirements)
+* [Game mockup](#game-mockup)
+* [Features](#features)
+* [Game architechture](#game-architechture)
+* [Sources](#documents-standards-and-sources)
 
 ## Introduction
 
