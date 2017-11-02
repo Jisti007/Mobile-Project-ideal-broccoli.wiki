@@ -87,7 +87,7 @@ Non-functional requirements describe how the system works.
 
 ## Game mockup
 
-![](http://dontgodont.com/dev/images/03.png)
+[Mockups](https://github.com/Jisti007/Mobile-Project-ideal-broccoli/wiki/Mockups)
 
 
 ## Features
