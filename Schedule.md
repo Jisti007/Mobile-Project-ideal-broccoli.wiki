@@ -62,6 +62,10 @@ future, current and past schedule of Project Onslaught
     <th>Amount (hours)</th>
   </tr>
   <tr>
+    <td>8.11.2017</td>
+    <td>6,5</td>
+  </tr>
+  <tr>
     <td>1.11.2017</td>
     <td>4</td>
   </tr>
@@ -103,4 +107,4 @@ future, current and past schedule of Project Onslaught
   </tr>
 </table>
 
-In total: 52
+In total: 58,5
