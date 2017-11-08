@@ -2,7 +2,7 @@
 
 When if a unit is moved to a hex which contains an enemy, it should initiate a fight and determine a winner.
 
-## Kuva
+## Image
 
 ![](http://dontgodont.com/images/idealbroccoli/temp.png)
 
@@ -17,6 +17,7 @@ When if a unit is moved to a hex which contains an enemy, it should initiate a f
   * App has been launched
   * A game is currently active
   * It is the player's turn
+  * Player owns any unit
   
 ### Use case description
 

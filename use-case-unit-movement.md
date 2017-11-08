@@ -2,7 +2,7 @@
 
 When a unit on the game map is tapped, it should then be "selected" and be able move to a different hex by tapping on the hex.
 
-## Kuva
+## Image
 
 ![](http://dontgodont.com/images/idealbroccoli/temp.png)
 
@@ -17,6 +17,7 @@ When a unit on the game map is tapped, it should then be "selected" and be able 
   * App has been launched
   * A game is currently active
   * It is the player's turn
+  * Player owns any unit
   
 ### Use case description
 
