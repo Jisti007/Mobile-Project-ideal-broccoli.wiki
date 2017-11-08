@@ -50,7 +50,7 @@ Dokumentti on jalostettu JAMK:in Ohjelmistotuotannon luennoitsijan Marko "narsum
 
 * Default Android Studio style, with the following changes:
 	* Tabs for indentation, not spaces.
-	* When calling functions with parameters on multiple lines, the parameters should only be indented using one tab.
+	* When calling functions with parameters on multiple lines, the parameters should be indented using one tab.
 
 
 ## Architecture
