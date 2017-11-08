@@ -2,94 +2,33 @@
 
 Dokumentti on jalostettu JAMK:in Ohjelmistotuotannon luennoitsijan Marko "narsuman" Rintamäen luomasta dokumenttipohjasta.
 
-## Otsikko
 
-Versionumero
+## Introduction
 
-Luokittelu (Salainen/Julkinen etc..)
-
-Vastuuhenkilö
+* The purpose of this document is to give a quick technical overview of this project.
 
 
+## Used Technologies
 
-
-
-## Johdatus
-
-* Johdatus dokumenttiin..
-
-
-
-
-## Yleiskuvaus
-
-* Esittele lyhyesti tuote tai kohde
-* Dokumentin tehtävä on avata esim. jatkokehittäjälle käsitys siitä miten tuote on toteutettu (Pelkkä lähdekoodi ei riitä)
-* Millaisia välineitä/työkaluja ja ympäristöjä tarvitaan, jos aioitaa kehitää tuotetta eteenpäin
-
-
-## Käytetyt teknologiat
-
-  * JAVA / Java Script ?
-  * HABA kieli
-  * Perustelut miksi! 
+* OpenGL ES 3.0
+* GLSL
+* C++
+* CMake
+* Java
+* Android
+* JNI
 
   
-## Tuotekehitysympäristöjen kuvaukset
+## Development Environment
 
-Kuvaa ainakin seuraavat:
-
-* Kehitysympäristö
-* Testausympäristö
-* Ajo/suoritusympäristö
-* Demoympäristö
-
-Eli miten nuo eri ympäristöt on toteutettu ko. projektissa
-
-## Käytetyt työvälineet ja niiden versionumerot
-
-* Kääntäjä xyz v1.0.1
-* debuggeri zky v2.05
-* Firefox 123
-* Perustelut miksi! 
+* Android Studio
+* Android Devices
+	* Android emulator does not support GLES 3, so testing must happen on a real device.
+* Git
+* GitHub
 
 
+## Architecture
 
-## Tärkeimmät tekniset ratkaisut joihin tuote nojaa
+* [Class Diagram](Class-Diagram.md)
 
-
-  * Käytetyt kirjastot(library)/kehikot(Framework) (JQuery v 23456, JAVA EE 8 + Spring ZZZ, React IO)   
-  * Muut jipot ja kikat
-  * Perustelut miksi! 
-  
-
-## Yleinen ohjelmsto arkkitehtuuri
-
-  * 
-  * Palvelut
-  
-
-## Palvelujen/n rajapinnat (Interfaces)
-
-  * [Esimerkki elävästä elämästä](https://virkailija.opintopolku.fi/koodisto-service/swagger/index.html)
-
-## Suoritysympäristön (tuotanto) kuvaus
-
-  * Miten tuote ajetaan tuotannossa 
-  * Sijoittelunäkymä (Depoyment diagram)
-
-
-## Tietokantakuvaukset
-
-
-ER-kaavio
-
-
-## 
-
-
-
-
-
-
-TBD
