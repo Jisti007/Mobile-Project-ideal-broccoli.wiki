@@ -42,34 +42,17 @@ General features that must be in the release version of the game.
 
 | Id | Requirement description | Category | In charge |
 |:-:|:-:|:-:|:-:|
-| GENREQ001 | Game must display 2D graphics | Graphics | VilRan | 
-| GENREQ002 | Game must generate a map that contains resources and acts as the playable area | Gameplay | VilRan | 
-| GENREQ003 | You have to be able to move the game camera | Controls | VilRan | 
-| GENREQ004 | Units have to be able to fight each other | Gameplay | VilRan | 
-| GENREQ005 | You have to be able to recruit more units from buildings | Gameplay | Jisti007 | 
-| GENREQ006 | You have to be able save and load your game | Other | Jisti007 | 
+| REQ001 | Game must display 2D graphics | Graphics | VilRan | 
+| REQ002 | Game must generate a map that contains resources and acts as the playable area | Gameplay | VilRan | 
+| REQ003 | You have to be able to move the game camera | Controls | VilRan | 
+| REQ004 | Units have to be able to fight each other | Gameplay | VilRan | 
+| REQ005 | You have to be able to recruit more units from buildings | Gameplay | Jisti007 | 
+| REQ006 | You have to be able save and load your game | Other | Jisti007 | 
 
 
 ## General Use Cases
 
-![](http://dontgodont.com/dev/images/01.jpg)
-
-## Functional requirements
-
-Functional requirements describe what the program should do.
-
-| Id | Requirement description | Category | In charge |
-|:-:|:-:|:-:|:-:|
-| REQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-
-
-## Non-functional requirements
-
-Non-functional requirements describe how the system works.
+[Use case library](Use-Cases)
 
 ### Performance
 
@@ -87,7 +70,7 @@ Non-functional requirements describe how the system works.
 
 ## Game mockup
 
-[Mockups](https://github.com/Jisti007/Mobile-Project-ideal-broccoli/wiki/Mockups)
+[Mockups](http://dontgodont.com/images/idealbroccoli/temp.png)
 
 
 ## Features
