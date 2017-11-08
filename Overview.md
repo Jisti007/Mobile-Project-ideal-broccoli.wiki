@@ -14,6 +14,7 @@ Dokumentti on jalostettu JAMK:in Ohjelmistotuotannon luennoitsijan Marko "narsum
 * GLSL
 * C++
 	* Was chosen to increase cross-platform portability.
+* XML
 * CMake
 * Android
 * Java
@@ -23,14 +24,33 @@ Dokumentti on jalostettu JAMK:in Ohjelmistotuotannon luennoitsijan Marko "narsum
 	* Because why type things twice.
 
 
+## Used Libraries
+
+* GLM
+	* For GL compatible linear algebra.
+* RapidXml
+	* For parsing XML.
+* stb_image
+	* For reading textures into GL compatible format.
+
+
 ## Development Environment
 
 * Android Studio
 * Android Devices
 	* Android emulator does not support GLES 3, so testing must happen on a real device.
 	* Tested using: Galaxy S5, Galaxy S5 Neo
+* GIMP
+	* At least for now.
 * Git
 * GitHub
+
+
+## Code Style
+
+* Default Android Studio style, with the following changes:
+	* Tabs for indentation, not spaces.
+	* 
 
 
 ## Architecture
