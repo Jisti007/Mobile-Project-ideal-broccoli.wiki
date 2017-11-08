@@ -1,6 +1,6 @@
 Welcome to the Mobile-Project-ideal-broccoli wiki!
 
-* [Overview](Overview)
+* [Technical Overview](Overview)
 * [Requirement Specification](Requirement-Specification)
 * [Use Cases](Use-Cases)
 * [Class Diagram](Class-Diagram)

@@ -1,7 +1,4 @@
-# Dokumentista
-
-Dokumentti on jalostettu JAMK:in Ohjelmistotuotannon luennoitsijan Marko "narsuman" Rintamäen luomasta dokumenttipohjasta.
-
+# Technical Overview
 
 ## Introduction
 
