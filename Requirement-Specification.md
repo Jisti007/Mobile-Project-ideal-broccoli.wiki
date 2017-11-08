@@ -34,7 +34,7 @@ This document is provided by the Ideal Broccoli-team, consisting of Ville Rantal
 
 ## Customer journey
 
-![](http://dontgodont.com/dev/images/03.png)
+![](http://dontgodont.com/images/idealbroccoli/temp.png)
 
 ## General requirements and restrictions
 
@@ -70,8 +70,7 @@ General features that must be in the release version of the game.
 
 ## Game mockup
 
-[Mockups](http://dontgodont.com/images/idealbroccoli/temp.png)
-
+[Mockups](https://github.com/Jisti007/Mobile-Project-ideal-broccoli/wiki/Mockups)
 
 ## Features
 
