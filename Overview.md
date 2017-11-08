@@ -13,17 +13,22 @@ Dokumentti on jalostettu JAMK:in Ohjelmistotuotannon luennoitsijan Marko "narsum
 * OpenGL ES 3.0
 * GLSL
 * C++
+	* Was chosen to increase cross-platform portability.
 * CMake
-* Java
 * Android
+* Java
 * JNI
+	* Needed to interface the native code with Android Java code.
+* Doxygen
+	* Because why type things twice.
 
-  
+
 ## Development Environment
 
 * Android Studio
 * Android Devices
 	* Android emulator does not support GLES 3, so testing must happen on a real device.
+	* Tested using: Galaxy S5, Galaxy S5 Neo
 * Git
 * GitHub
 
