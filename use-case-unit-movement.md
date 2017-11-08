@@ -6,7 +6,7 @@ When a unit on the game map is tapped, it should then be "selected" and be able 
 
 ![](http://dontgodont.com/images/idealbroccoli/temp.png)
 
-###Created by: Jaakko Tammela
+### Created by: Jaakko Tammela
 
   * 8.11.2017 / Version 0.1
   * Process

@@ -6,7 +6,7 @@ An active game state can be saved and then loaded at the user's convinience.
 
 ![](http://dontgodont.com/images/idealbroccoli/temp.png)
 
-###Created by: Jaakko Tammela
+### Created by: Jaakko Tammela
 
   * 8.11.2017 / Version 0.1
   * Process

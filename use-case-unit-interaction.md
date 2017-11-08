@@ -6,7 +6,7 @@ When if a unit is moved to a hex which contains an enemy, it should initiate a f
 
 ![](http://dontgodont.com/images/idealbroccoli/temp.png)
 
-###Created by: Jaakko Tammela
+### Created by: Jaakko Tammela
 
   * 8.11.2017 / Version 0.1
   * Process
