@@ -52,5 +52,5 @@
 
 ## Architecture
 
-* [Class Diagram](Class-Diagram.md)
+* [Class Diagram](Class-Diagram)
 
