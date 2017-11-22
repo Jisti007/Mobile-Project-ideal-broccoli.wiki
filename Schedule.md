@@ -62,6 +62,18 @@ future, current and past schedule of Project Onslaught
     <th>Amount (hours)</th>
   </tr>
   <tr>
+    <td>21.11.2017</td>
+    <td>6</td>
+  </tr>
+  <tr>
+    <td>16.11.2017</td>
+    <td>6</td>
+  </tr>
+  <tr>
+    <td>15.11.2017</td>
+    <td>7</td>
+  </tr>
+  <tr>
     <td>8.11.2017</td>
     <td>6,5</td>
   </tr>
