@@ -62,6 +62,14 @@ future, current and past schedule of Project Onslaught
     <th>Amount (hours)</th>
   </tr>
   <tr>
+    <td>7.12.2017</td>
+    <td>7</td>
+  </tr>
+  <tr>
+    <td>29.11.2017</td>
+    <td>6</td>
+  </tr>
+  <tr>
     <td>21.11.2017</td>
     <td>6</td>
   </tr>
@@ -119,4 +127,4 @@ future, current and past schedule of Project Onslaught
   </tr>
 </table>
 
-In total: 58,5
+In total: 71,5 per henkilö
