@@ -127,4 +127,4 @@ future, current and past schedule of Project Onslaught
   </tr>
 </table>
 
-In total: 71,5 per henkilö
+In total: 90,5 per person
