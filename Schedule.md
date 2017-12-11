@@ -62,6 +62,10 @@ future, current and past schedule of Project Onslaught
     <th>Amount (hours)</th>
   </tr>
   <tr>
+    <td>11.12.2017</td>
+    <td>9</td>
+  </tr>
+  <tr>
     <td>7.12.2017</td>
     <td>7</td>
   </tr>
@@ -127,4 +131,4 @@ future, current and past schedule of Project Onslaught
   </tr>
 </table>
 
-In total: 90,5 per person
+In total: 99,5 per person
