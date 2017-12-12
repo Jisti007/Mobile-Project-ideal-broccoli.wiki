@@ -1,4 +1,4 @@
-Welcome to the Mobile-Project-ideal-broccoli wiki!
+Welcome to the Project Onslaught wiki!
 
 * [Technical Overview](Overview)
 * [Requirement Specification](Requirement-Specification)
